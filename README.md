@@ -27,3 +27,7 @@ Hybridgestaltung aus Version 2 und 3: kompakter Serifenschriftzug mit Ausrufezei
 ## Version 3.2
 
 Unterhaltung zuerst: 36 Wuchteln, Österreich-Quiz (16 Fragen, 5 pro Runde), Alltags-Bingo (24 Situationen), 8 wechselnde redaktionelle Wochenpost-Ausgaben. 32 Geschichten unverändert. Newsletter-Anfrage und Redaktionskontakt via POST /api/kontakt mit nativem Formular und optionalem Inline-Ergebnis. Serverseitige Bindings MAIL (send_email, restricted destination), MAIL_FROM, MAIL_TO, MAIL_RATE, MAIL_GLOBAL; keine Empfängeradresse im Repository oder Frontend. Keine automatische Aufnahme in Verteiler, persönliche Bestätigung erforderlich. Origin-Prüfung, Honeypot, doppelte Rate Limits, Validierung und Größenbegrenzung. 43 simulierte HTTP-Routen, 14 Mailtests inkl. vier simulierten erfolgreichen Zustellungen, keine echte Mail gesendet. Reale Mailzustellung separat prüfen.
+
+## Version 3.3
+
+Redaktioneller Feinschliff: gemeinsamer, kompakter Einstieg mit Titelgeschichte und Tageswuchtel, bebilderte Mini-Stories, eigener Streifen für redaktionelle Empfehlungen, mobil reduzierte Navigation mit Mehr-Menü, abgestimmte Papierfarben und klare Abstände. Alle 32 Geschichten, Formulare und fünf JavaScript-Blöcke exakt unverändert; Worker nur Versionsnummer. 43 simulierte Routentests bestanden. Repräsentativer Layoutentwurf in Chromium bei sechs Viewport-Breiten (360, 390, 768, 1024, 1280, 1440) ohne horizontalen Überlauf getestet; öffentliches Live-Rendering und reale Mailzustellung separat prüfen.

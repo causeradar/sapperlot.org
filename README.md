@@ -1,5 +1,7 @@
 # Sapperlot.org
 
+Version 3.0 — vollständiges redaktionelles Redesign. 32 Geschichten (24 unverändert, 8 neu in der Serie Herr Pichler & Frau Huber), 24 Satiremeldungen, Tagesempfehlung, Grant-O-Meter, Ausredenbehörde, Tageshoroskop, PNG-Spruchkarten, Merkliste und optionale lokale Lesemarkierungen. RSS und Sitemap. Alle bisherigen Inhalte und Funktionen bleiben erhalten.
+
 Satiremagazin, Version 2.1.1. Die Website enthält 24 vollständige Geschichten, tagesabhängige redaktionelle Empfehlungen, 24 Satiremeldungen und interaktive Generatoren. Keine externe Frontend-Bibliothek.
 
 ## Deployment
@@ -13,3 +15,7 @@ Die Geschichten sind vollständig im HTML enthalten. Neue Geschichten benötigen
 ## Hotfix 2.1.1
 
 Frontend initialisation fixed: querySelectorAll for the story collection. Grant calculator is enabled only after event listeners are registered. Tests exercise full initialization, form submit at 0/50/100%, no navigation and reset using a simulated DOM.
+
+## Version 3.0
+
+Moderne, textorientierte Gestaltung ohne Comic-Kachelraster. Die ursprünglichen Illustrationen bleiben in den einzelnen Geschichten erhalten. 42 simulierte HTTP-Tests, vollständige Frontend-Initialisierung mit Mock-DOM, Grant 0/50/100 %, Reset, Ausreden, Horoskop und Ungelesen-Filter geprüft. PNG-Export implementiert, visueller Browser-Livetest noch offen.

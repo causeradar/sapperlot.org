@@ -23,3 +23,7 @@ Moderne, textorientierte Gestaltung ohne Comic-Kachelraster. Die ursprünglichen
 ## Version 3.1
 
 Hybridgestaltung aus Version 2 und 3: kompakter Serifenschriftzug mit Ausrufezeichen, warme Papierfarben, ursprüngliche Titelillustration, redaktionelle Vorschaubilder, acht neue eigenständige SVG-Illustrationen für Pichler & Huber, Schnellzugriff zu den interaktiven Rubriken. Alle 32 Geschichten bytegenau im Text erhalten, bestehende Routen und Funktionen unverändert. 42 simulierte HTTP-Tests und erneute Frontend-Initialisierungstests erfolgreich; lokale Layoutvorschau anhand des bisherigen HTML, öffentlicher Browser-Livetest aus der Umgebung nicht möglich.
+
+## Version 3.2
+
+Unterhaltung zuerst: 36 Wuchteln, Österreich-Quiz (16 Fragen, 5 pro Runde), Alltags-Bingo (24 Situationen), 8 wechselnde redaktionelle Wochenpost-Ausgaben. 32 Geschichten unverändert. Newsletter-Anfrage und Redaktionskontakt via POST /api/kontakt mit nativem Formular und optionalem Inline-Ergebnis. Serverseitige Bindings MAIL (send_email, restricted destination), MAIL_FROM, MAIL_TO, MAIL_RATE, MAIL_GLOBAL; keine Empfängeradresse im Repository oder Frontend. Keine automatische Aufnahme in Verteiler, persönliche Bestätigung erforderlich. Origin-Prüfung, Honeypot, doppelte Rate Limits, Validierung und Größenbegrenzung. 43 simulierte HTTP-Routen, 14 Mailtests inkl. vier simulierten erfolgreichen Zustellungen, keine echte Mail gesendet. Reale Mailzustellung separat prüfen.

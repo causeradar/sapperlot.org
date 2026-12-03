@@ -31,3 +31,7 @@ Unterhaltung zuerst: 36 Wuchteln, Österreich-Quiz (16 Fragen, 5 pro Runde), All
 ## Version 3.3
 
 Redaktioneller Feinschliff: gemeinsamer, kompakter Einstieg mit Titelgeschichte und Tageswuchtel, bebilderte Mini-Stories, eigener Streifen für redaktionelle Empfehlungen, mobil reduzierte Navigation mit Mehr-Menü, abgestimmte Papierfarben und klare Abstände. Alle 32 Geschichten, Formulare und fünf JavaScript-Blöcke exakt unverändert; Worker nur Versionsnummer. 43 simulierte Routentests bestanden. Repräsentativer Layoutentwurf in Chromium bei sechs Viewport-Breiten (360, 390, 768, 1024, 1280, 1440) ohne horizontalen Überlauf getestet; öffentliches Live-Rendering und reale Mailzustellung separat prüfen.
+
+## Version 3.4
+
+Visuelle Rückkehr zur großzügigen Gestaltung von Version 3.2, ohne neue Verdichtung. Desktop-Layout und Inhalt exakt wie 3.2 (außer Versionsnummer); einziges funktionales Layout-Extra ist das mobile Mehr-Menü aus 3.3. Alle Geschichten, Formulare und Skripte unverändert. Worker-Logik unverändert. 43 simulierte HTTP-Routentests erfolgreich; öffentlicher Browser-Livetest und tatsächliche Mailzustellung nicht erneut verifiziert.
